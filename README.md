@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I'm Jaisuriya J 👋
 
-<!--
-**Jaisuriya978/Jaisuriya978** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Web Developer | React, Python, SQL & JavaScript/TypeScript | B.E. Computer Science And Engineering (RMKCET 2021-2025)
 
-Here are some ideas to get you started:
+I build responsive, user-friendly web applications from front-end interfaces to REST APIs and databases. Currently open to Full Stack Engineer and Junior Software Developer opportunities (immediate joiner, hybrid & On-site preferred).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+- 🎓 Education: B.E. in Computer Science Engineering — RMK College of Engineering and Technology (2025)
+- 💼 Experience: Former Full Stack Web Developer at Seyon Tech Digital Media Solutions + 1 year of web development internship experience
+- 🛠️ Focus: React.js + Vite front-ends, Node.js/Express & Python/Django back-ends, relational databases, and clean UI/UX
+- 📍 Location: Chennai, Tamil Nadu, India
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/jaisuriya-j-3396b5300/) • [Email](mailto:jaisuriya978@gmail.com)
+
+---
+
+### 💻 Tech Stack
+
+Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+Deployment & Tools
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+### ✨ Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| GeeksforGeeks UI Clone & Zoo Website | Multi-device responsive front-end interfaces built with HTML, CSS, Bootstrap, JavaScript and React.js. | [Live Demo](https://jaisuriya978.github.io/GFG-Website/) & [Live Demo](https://jaisuriya978.github.io/zoo-website/) |
+
+| SKB Institute Web Page | Responsive web Page for Montessori training and childcare education, featuring graduate video testimonials and mobile-first layouts. | [Live Demo](https://jaisuriya978.github.io/SKB-Institute/) |
+
+| Digital Marketing Class | Responsive landing page / web interface for a digital marketing course, featuring structured modules, service highlights, and mobile-friendly layouts. | [Live Demo](https://jaisuriya978.github.io/digital-marketing-class/) |
+
+| Helix HR | HR management web application built with responsive UI components and modern full-stack workflows. | [Live Demo](https://seyontech-helix-fj03bisir-jaisuriya978-9424s-projects.vercel.app/) |
+
+| Pushpa Online Class | Responsive online learning platform interface with clean navigation, course highlights, and mobile-friendly layouts deployed on Vercel. | [Live Demo](https://pushpa-online-class.vercel.app/) |
+
+---
+
+### 📊 GitHub Stats
+
+![Jaisuriya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jaisuriya978&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaisuriya978&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🔗 Connect With Me
+[![GitHub](https://img.shields.io/badge/GitHub-Jaisuriya978-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jaisuriya978)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaisuriya-j-3396b5300/)
+[![Instagram](https://img.shields.io/badge/Instagram-_jai_07.suriya_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jai_07.suriya/)
