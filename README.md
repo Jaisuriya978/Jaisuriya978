@@ -11,7 +11,7 @@ I build responsive, user-friendly web applications from front-end interfaces to 
 - 💼 Experience: Former Full Stack Web Developer at Seyon Tech Digital Media Solutions + 1 year of web development internship experience
 - 🛠️ Focus: React.js + Vite front-ends, Node.js/Express & Python/Django back-ends, relational databases, and clean UI/UX
 - 📍 Location: Chennai, Tamil Nadu, India
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/jaisuriya-j-3396b5300/) • [Email](mailto:jaisuriya978@gmail.com)
+- - 📫 Reach me: [Portfolio](https://jaisuriya978.github.io/portfolio/) • [LinkedIn](https://www.linkedin.com/in/jaisuriya-j-3396b5300/) • [Email](mailto:jaisuriya978@gmail.com)
 
 ---
 
