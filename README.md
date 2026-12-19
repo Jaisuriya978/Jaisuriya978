@@ -2,7 +2,7 @@
 
 Full Stack Web Developer | React, Python, SQL & JavaScript/TypeScript | B.E. Computer Science And Engineering (RMKCET 2021-2025)
 
-I build responsive, user-friendly web applications from front-end interfaces to REST APIs and databases. Currently open to Full Stack Engineer, AI Frontend Engineer and Junior Software Developer opportunities (immediate joiner, hybrid & On-site preferred).
+I build responsive, user-friendly web applications from front-end interfaces to REST APIs and databases. Currently open to Full Stack Engineer, AI Frontend Engineer, Junior Forward Deployed Engineer, Site Reliability Engineer and Junior Software Developer opportunities (immediate joiner, hybrid & On-site preferred).
 
 ---
 
