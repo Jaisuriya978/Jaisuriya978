@@ -2,13 +2,13 @@
 
 Full Stack Web Developer | React, Python, SQL & JavaScript/TypeScript | B.E. Computer Science And Engineering (RMKCET 2021-2025)
 
-I build responsive, user-friendly web applications from front-end interfaces to REST APIs and databases. Currently open to Full Stack Engineer and Junior Software Developer opportunities (immediate joiner, hybrid & On-site preferred).
+I build responsive, user-friendly web applications from front-end interfaces to REST APIs and databases. Currently open to Full Stack Engineer, AI Frontend Engineer and Junior Software Developer opportunities (immediate joiner, hybrid & On-site preferred).
 
 ---
 
 ### 🚀 About Me
 - 🎓 Education: B.E. in Computer Science Engineering — RMK College of Engineering and Technology (2025)
-- 💼 Experience: Former Full Stack Web Developer at Seyon Tech Digital Media Solutions + 1 year of web development internship experience
+- 💼 Experience: Former Full Stack Web Developer at Seyon Tech Digital Media Solutions + 1 year of web development internship experiences
 - 🛠️ Focus: React.js + Vite front-ends, Node.js/Express/MongoDB & Python/Django back-ends, relational databases, Code Review, Deployment and clean UI/UX
 - 📍 Location: Chennai, Tamil Nadu, India
 - 📫 Reach me: [Portfolio](https://jaisuriya978.github.io/portfolio/) • [LinkedIn](https://www.linkedin.com/in/jaisuriya-j-3396b5300/) • [Email](mailto:jaisuriya978@gmail.com)
